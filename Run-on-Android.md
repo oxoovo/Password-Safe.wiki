@@ -1,4 +1,4 @@
-# Install Password-Safe on android
+# Run Password-Safe on android
 
 ## search Pydroid 3
 ![Screenshot](https://raw.githubusercontent.com/oxoovo/Password-Safe/main/Pydroid-Screenshots/Screenshot1.jpg)
